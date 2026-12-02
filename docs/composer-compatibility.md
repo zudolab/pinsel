@@ -13,17 +13,30 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 
 | Identity or gate | Current recorded value |
 | --- | --- |
-| Pinsel integration | [Coordinated workspace opening](#coordinated-workspace-opening--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
-| Installed package / upstream attestation | `85e6212c72d97d9ed9b8cb1845b37250ff4676e8` / `bdaf74a81717c3ac4ddbfbbfe29e4e63a74fb71a` from [Composer PR #1020](https://github.com/Takazudo/zudo-composer/pull/1020). |
+| Pinsel integration | [Responsive Content model selection](#responsive-content-model-selection--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
+| Installed package | `98035eca643df54ae671751c59c1b1911e231737` from [Composer #1021](https://github.com/Takazudo/zudo-composer/issues/1021). |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
-| Current installed checks | Frozen install, dedupe and nine isolated public imports passed. Fresh-stage edit, save, reload, stopped capture and offline build passed on the current package. |
+| Current installed checks | Both importers and Git archives verified. The previous package’s completed edit and recovery proofs are recorded below. |
 | CMS UX repin main CI | [Run 44952067731](https://github.com/zudolab/pinsel/actions/runs/44952067731) at `2da915832870b468ad567424a1aa27404bfdd847` passed all four jobs. Vitest: 1024 passed, 19 skipped. Playwright: 99 passed, 15 skipped, mainly public site, styleguide and visitor coverage. Full native-CMS acceptance remains open. |
 | Previous aa8 installed evidence | Six-route owner-selection matrix complete; retained static preview/build PASS183s and visitor PASS54s; Header href forward saved then separate readonly recovery PASS285s, inverse PASS411s, restart PASS118s. Original failed forward remains FAIL. |
 | Results / FAQ families | At Composer `e802741aaf51bae69b4db67ddc3d80494be61043` on a fresh `notes-v1` stage: FAQ family `fresh-s-faq5-1148` (43 phases) and Results family `fresh-s-res1-1320` (45 phases) complete, with created/moved/restored builds, visitor checks, acceptance manifests and two-child order. The original History41 continuation closed as moot. See [#56](https://github.com/zudolab/pinsel/issues/56#issuecomment-7046662921) and [#62](https://github.com/zudolab/pinsel/issues/62). |
 | Historical full acceptance | At b434/5fe: human PASS969s; semantic refusals PASS256s; controlled recovery PASS270s; fake-provider Assistant seven-case PASS3455s. At Composer `c5ffd410f74ba4b3aa003da068efeeae6e663c37`, the human, negative, response-loss recovery and static gates passed. Seven fake-provider Assistant scenarios have qualified individual evidence, with interrupted suites and Local cleanup failure retained. |
 | Header href | [Sequencing acceptance](#header-href-sequencing-acceptance--2026-11-26) passed at Pinsel `06fec356e878252e6933e90971ece9463d479c0c` on historical Composer `af064e5fadb3a6035522a0f8828ec3c1e8f3b344`. |
 | Open acceptance | Broader installed adoption remains open in [#55](https://github.com/zudolab/pinsel/issues/55) and [#51](https://github.com/zudolab/pinsel/issues/51). Authenticated full-CMS Assistant ([#58](https://github.com/zudolab/pinsel/issues/58)) is **NOT_RUN**. The owner confirmed all prior content was dummy data and [#57](https://github.com/zudolab/pinsel/issues/57#issuecomment-7049273622) closed as moot. Deployment remains disabled. |
+
+## Responsive Content model selection — 2026-12-02
+
+[Composer #1020](https://github.com/Takazudo/zudo-composer/pull/1020) merged at
+`bce356032b2da615a82439cc4e36250aa42acce5`. Its [main CI trace](https://github.com/Takazudo/zudo-composer/actions/runs/46852098858/job/143359156415)
+identified a separate race. Opening a model from bare `/content` qualifies the
+URL with its existing provider. Composer remounted the same provider, issued
+a duplicate model read, and lost an immediately selected **Edit schema** when
+the late response selected Entries.
+
+Both Pinsel importers install `98035eca643df54ae671751c59c1b1911e231737`.
+This package retains the active Content editor when qualifying its selection.
+The ZFB peer and component contract remain at their previous versions.
 
 ## Coordinated workspace opening — 2026-12-02
 
@@ -36,7 +49,7 @@ Both observations and the retained owner data are tracked in
 [Pinsel #75](https://github.com/zudolab/pinsel/issues/75) and
 [Composer #1019](https://github.com/Takazudo/zudo-composer/issues/1019).
 
-Both Pinsel importers now install `85e6212c72d97d9ed9b8cb1845b37250ff4676e8`
+Both Pinsel importers installed `85e6212c72d97d9ed9b8cb1845b37250ff4676e8`
 with ZFB 8.1.2. This package loads the Content tree for the opened workspace,
 clears a prior workspace's navigation while opening, and cancels focused
 record-name edits before blur can commit them. The Pinsel renderer also uses
