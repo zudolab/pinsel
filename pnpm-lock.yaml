@@ -103,8 +103,8 @@ importers:
         specifier: ^4.3.6
         version: 4.6.7
       zudo-composer:
-        specifier: git+https://github.com/Takazudo/zudo-composer.git#98035eca643df54ae671751c59c1b1911e231737
-        version: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/98035eca643df54ae671751c59c1b1911e231737(@takazudo/zfb@8.1.2)(@types/node@22.20.5)(@zudo-composer/component-contract@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+        specifier: git+https://github.com/Takazudo/zudo-composer.git#22a619c12641d82cf6b12fbe93099ed21c841612
+        version: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/22a619c12641d82cf6b12fbe93099ed21c841612(@takazudo/zfb@8.1.2)(@types/node@22.20.5)(@zudo-composer/component-contract@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
   packages/pinsel-ui:
     dependencies:
@@ -115,8 +115,8 @@ importers:
         specifier: git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0
         version: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0
       zudo-composer:
-        specifier: git+https://github.com/Takazudo/zudo-composer.git#98035eca643df54ae671751c59c1b1911e231737
-        version: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/98035eca643df54ae671751c59c1b1911e231737(@takazudo/zfb@8.1.2)(@types/node@22.20.5)(@zudo-composer/component-contract@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
+        specifier: git+https://github.com/Takazudo/zudo-composer.git#22a619c12641d82cf6b12fbe93099ed21c841612
+        version: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/22a619c12641d82cf6b12fbe93099ed21c841612(@takazudo/zfb@8.1.2)(@types/node@22.20.5)(@zudo-composer/component-contract@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
 
 packages:
 
@@ -1813,8 +1813,8 @@ packages:
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
-  zudo-composer@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/98035eca643df54ae671751c59c1b1911e231737:
-    resolution: {gitHosted: true, integrity: sha512-CuKkCeVif7Cm6vRQdn39PeKfADDP21dATsN0ES64SyZcC65VAuytOloRwQ2nM9+pzol9henEZU11zSY2Flx7LA==, tarball: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/98035eca643df54ae671751c59c1b1911e231737}
+  zudo-composer@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/22a619c12641d82cf6b12fbe93099ed21c841612:
+    resolution: {gitHosted: true, integrity: sha512-uzaZHdEKtBysC+/W+jCxaIz6ROx3cdcN/IaFdwnbLEDVTDKigQz8v3tKPeTQviXC6twwQaDJq1oq1S6Jq2vqiA==, tarball: https://codeload.github.com/Takazudo/zudo-composer/tar.gz/22a619c12641d82cf6b12fbe93099ed21c841612}
     version: 0.0.0
     engines: {node: '>=24 <25', pnpm: 11.5.2}
     hasBin: true
@@ -3432,7 +3432,7 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zudo-composer@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/98035eca643df54ae671751c59c1b1911e231737(@takazudo/zfb@8.1.2)(@types/node@22.20.5)(@zudo-composer/component-contract@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1):
+  zudo-composer@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/22a619c12641d82cf6b12fbe93099ed21c841612(@takazudo/zfb@8.1.2)(@types/node@22.20.5)(@zudo-composer/component-contract@https://codeload.github.com/Takazudo/zudo-composer/tar.gz/c0b452da075b66757c60bd0d721a47062d4354d0)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1):
     dependencies:
       '@anthropic-ai/sdk': 0.131.0(zod@4.6.7)
       '@codemirror/commands': 6.11.2
