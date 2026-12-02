@@ -17,7 +17,7 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 | Installed package / upstream attestation | `22a619c12641d82cf6b12fbe93099ed21c841612` / `4064161a4258fb27dbab14c47952fd86c4f301c4` from [Composer PR #1024](https://github.com/Takazudo/zudo-composer/pull/1024). |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
-| Current installed checks | Installed consumer acceptance for this pin is tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
+| Current installed checks | Both Git archives and importer paths matched the lockfile. Responsive Content navigation, the coordinated Mapping/Note edit and independent recovery passed. Both stopped offline builds verified 14 routes and 143 public files. |
 | CMS UX repin main CI | [Run 44952067731](https://github.com/zudolab/pinsel/actions/runs/44952067731) at `2da915832870b468ad567424a1aa27404bfdd847` passed all four jobs. Vitest: 1024 passed, 19 skipped. Playwright: 99 passed, 15 skipped, mainly public site, styleguide and visitor coverage. Full native-CMS acceptance remains open. |
 | Previous aa8 installed evidence | Six-route owner-selection matrix complete; retained static preview/build PASS183s and visitor PASS54s; Header href forward saved then separate readonly recovery PASS285s, inverse PASS411s, restart PASS118s. Original failed forward remains FAIL. |
 | Results / FAQ families | At Composer `e802741aaf51bae69b4db67ddc3d80494be61043` on a fresh `notes-v1` stage: FAQ family `fresh-s-faq5-1148` (43 phases) and Results family `fresh-s-res1-1320` (45 phases) complete, with created/moved/restored builds, visitor checks, acceptance manifests and two-child order. The original History41 continuation closed as moot. See [#56](https://github.com/zudolab/pinsel/issues/56#issuecomment-7046662921) and [#62](https://github.com/zudolab/pinsel/issues/62). |
@@ -43,6 +43,45 @@ attests 805 files with normalized SHA-256
 `7e0687070de9b8c7db48fc9283485761c8a54996f4f6ab357ff90434ed5edef3`
 at `4064161a4258fb27dbab14c47952fd86c4f301c4`. The contract and ZFB
 peer retain their preceding pins.
+
+On Pinsel `93ca6c307882da7232fbdb0c18cee547f57912c8`, a clean frozen
+install resolved both Git archives from the lockfile. External install and
+all nine runtime imports passed with Node 24.13.1 and pnpm 11.5.2. The
+[push CI run](https://github.com/zudolab/pinsel/actions/runs/46865829801)
+passed all four jobs.
+
+Opening Note from bare Content and choosing Edit schema on a narrow screen
+fetched the model once, left Schema selected, and sent zero mutations.
+At the saved Lessons native preview freeze, two other tabs opened Home
+pricing Mapping and the target Note. The rail contained 25 models, the
+selected consultation record exposed eight Course fields and all six preview
+bindings resolved. The draft survived reconciliation and Escape restored the
+saved name. One Note save advanced its generation and Content token from
+1 to 2. Reload and the built H1 showed the edit. The before digest was
+`dc190fd53668cc64006c7694dee80b2eda3f4f78cf5e68197d4c3fdd3dd638d0`.
+The stopped and post-build captures matched at
+`c2c7d5ccc6292b0885c22681e38041609444a1a84049ccd2feb2162115eefedd`.
+The offline build verified 14 routes and all 143 public files. Three early
+Lessons snapshot reads reported authoring-busy. Both qualified workspace
+opens and the single Note save returned HTTP 200.
+[Installed replay](https://github.com/zudolab/pinsel/issues/75#issuecomment-7343399763).
+
+A separate HostDocumentPage placement edit lost its successful response.
+After restart the original operation and receipt were recovered. A separately
+confirmed inverse restored placement order and canonical owner values, with
+zero Content generation changes. The restored and post-build captures matched
+at `fe4ededcf87e555e619e4e91aa713009a419600ab440cb695c1c0fda2f7fcf8a`.
+All 14 routes and 143 public files were verified.
+[Recovery proof](https://github.com/zudolab/pinsel/issues/78#issuecomment-7343358058).
+
+The full local test run uncovered the same 15 ms hanging-drain test scheduling
+failure observed on the preceding package. Its quiet-period clock now allows
+the real drain timer to run deterministically. The test asserts one drain
+call, the timeout refusal and the held phase. All nine focused tests and
+1,028 unit tests passed, with 19 unit skips. Guarded Chromium passed 99 tests
+with 15 skips. The site and styleguide builds passed, including the 153-file
+output boundary and 50 styleguide pages.
+[Red and green results](https://github.com/zudolab/pinsel/issues/78#issuecomment-7343262975).
 
 ## Responsive Content model selection — 2026-12-02
 
