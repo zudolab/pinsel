@@ -10,7 +10,7 @@ Two distinct package-root commits of `Takazudo/zudo-composer` are consumed. Neit
 
 | Package | Manifest specifier (both importers) | Lockfile tarball integrity | Identity |
 | --- | --- | --- | --- |
-| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#623c292e3215d7a846721a82781f68ad1424bb3c` | `sha512-xGspZRSFwIJ6Rg0L38eElX6ZfCDg7EKL6HmNvTVUYlHk6vh/TIF2leqh+mW+TUNKzyBfstslFb26kIPjKjMwsA==` | Exact source for native renderer verification ([Composer PR #1001](https://github.com/Takazudo/zudo-composer/pull/1001)), attested by `fec041aef6aea40449386928c9500ba5e6726514`. Frozen install and dedupe passed. The previous native page-edit recovery pin retains its evidence in the compatibility ledger. |
+| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#f276c1f9a35318e3e44125035f8b33f7f33db701` | `sha512-gkxomuGCo6MIHEwM8CDSDgEnJN190q+vDhqdwBsqd8mJAyoMtg57rvwa5mxDI3Yub+3q7HiiV3QVcDkQk5ccwA==` | Payload attested at `b22e5a9fba2cbb01d44570f42fc33332660b4fb7`, merged in [Composer #1016](https://github.com/Takazudo/zudo-composer/pull/1016). |
 | `@zudo-composer/component-contract` | `git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0` | `sha512-cGk7w+sB/cAKH90K93MH9jWlQtKcbjru9bQIFuNUIBZ13oC/qALeZyxNfmIaCPpQJknY6W8S73GLJ2eMn0gHVA==` | Contract package-root handoff commit (`package/component-contract-v1`), version 1.0.0. Unchanged since the first pin. |
 
 Importers: `packages/pinsel-content`, `packages/pinsel-ui`. Both are installed only as `git+https://github.com/Takazudo/zudo-composer.git#<full-sha>`; there is no npm release of `zudo-composer`.
@@ -21,28 +21,28 @@ Importers: `packages/pinsel-content`, `packages/pinsel-ui`. Both are installed o
 | --- | --- | --- | --- | --- |
 | `@playwright/test` | `1.64.0` | 1.64.0 | `.` | `sha512-oTN9FNYuN6bqQMwiho6jJKLCG2/QOYCixGXuCjRmzOq23eODeukuY2XiAVoVpAECbuezMt1MHQjAiQxK8F+Y+g==` |
 | `@types/node` | `^22.20.5` | 22.20.5 | `.` | `sha512-U2+DNr+wSjpsTS/wZGYHq7GcwfuSmKiKvoPvK22zwTlRhU91yOniN4qRR5KhIjvif7ysw/dz/hKmfDH0Ris4aA==` |
+| `axe-core` | `4.14.0` | 4.14.0 | `.` | `sha512-9WTZxEjsZ7b13TH8JPmbV2z8CHbl80/2hm3XPEG4JgNdQLK81IBRXmSxHfMAOkSqQeRxT/0dwNDz2GOm3zzpcQ==` |
 | `happy-dom` | `20.14.6` | 20.14.6 | `.` | `sha512-5DDsf4QmEIlRL6NkCv/fxSjYHHkZceL/IaYQdJc2h3G7DRTEai++VTjbfL0LB9geW2VrA3+vrjF3Efx+OTtX0Q==` |
+| `tsx` | `4.23.15` | 4.23.15 | `.` | `sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==` |
 | `typescript` | `^5.9.3` | 5.9.3 | `.` | `sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==` |
 | `vitest` | `4.1.11` | 4.1.11 | `.` | `sha512-fhACrNXUidIbGSBr5FlbuBkO7VWC1ZyLl0DO4CU2DrQoAPxX84Ysxs+HeGQpii5lZWV1Q4gBZTTu49mF+A6Edw==` |
-| `zod` | `^4.3.6` | 4.6.5 | `apps/styleguide`, `packages/pinsel-content` | `sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==` |
+| `@takazudo/zfb` | `8.1.0` | 8.1.0 | `apps/site`, `apps/styleguide`, `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-Dvl47+jlvf9S3bWDs9n3kaKHsm7Bx14tmjAXWnmY0KbOJrpT80XKRMCDLqESV/cxJu+EE7Rqb8CMwPJ7SluAfg==` |
+| `@takazudo/zfb-runtime` | `8.1.0` | 8.1.0 | `apps/site`, `apps/styleguide` | `sha512-QbU4zBWiA1eUoZBhCRBPvY1a0PYQYCbs3LnhiQjaF4UYMXNlvKUT/6KXZX1GRfcZzaU38vm+qspb/nNbGBDY8A==` |
 | `wrangler` | `4.149.0` | 4.149.0 | `apps/site` | `sha512-OzK7xmB5r5iLKb3cIT3783g13fe6T7xyeKu9LEdUyl+DKAM2KP/jkjnE0OUhyw+mB/XJM9ycjgF3MWm8PR9amg==` |
-| `@zudo-composer/component-contract` | `git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0` | 1.0.0 (git `c0b452da075b66757c60bd0d721a47062d4354d0`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-cGk7w+sB/cAKH90K93MH9jWlQtKcbjru9bQIFuNUIBZ13oC/qALeZyxNfmIaCPpQJknY6W8S73GLJ2eMn0gHVA==` |
-| `preact` | `^10.29.8` | 10.29.8 | `apps/styleguide`, `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-ej2aVZ+vZ8WO7tvlQWRM9N63A0KzF9q4mWJfDUHgYaIofWY9hu74QdnQrjoPMmZi2/nZ5gN0bJCQF49xQqx09Q==` |
-| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#623c292e3215d7a846721a82781f68ad1424bb3c` | 0.0.0 (git `623c292e3215d7a846721a82781f68ad1424bb3c`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-xGspZRSFwIJ6Rg0L38eElX6ZfCDg7EKL6HmNvTVUYlHk6vh/TIF2leqh+mW+TUNKzyBfstslFb26kIPjKjMwsA==` |
-| `tsx` | `4.23.15` | 4.23.15 | `.` | `sha512-Yiex1Ovn8z2xPpOWckIiysV1SSyRMY9BkLF++q0yKiDxCqRhosKfMg3janKkiLBwZ5c/YryloKwGZcrEmtwxKw==` |
-| `@takazudo/zfb` | `5.1.5` | 5.1.5 | `apps/site`, `apps/styleguide`, `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-V8czYQoiwa2N19gb9MwcgE0Re6TV5ea9yfIrL4casySOzkh8kM/TRKNL0I5Ix1T9LjyqBcaNP59v/PorJZnuTg==` |
-| `@takazudo/zfb-runtime` | `5.1.5` | 5.1.5 | `apps/site`, `apps/styleguide` | `sha512-zKB8rhkxgvYa44vXtlxn8hR7fIir5wsCe+8C8NKWHHYkgb654yXD0+myiLPqkEQhtifvpn54PwUhCJBmcG6eiQ==` |
 | `@tailwindcss/browser` | `4.3.2` | 4.3.2 | `apps/styleguide` | `sha512-R6hewP9HHwLAY88bFkgAYFIQMRGi9bqx6sR1anI3IThTJtwhPlAm4aHIzDKrnJ8Ct4M3d5A9PCsah8Z5+EjLiQ==` |
-| `@takazudo/zdtp` | `0.9.0` | 0.9.0 | `apps/styleguide` | `sha512-8kXEoi+K82v7akI1jOzuBqnoy6P4z6tMB0dtd6N1nBxppogkIX0MhjiToFwyBye0QL9bQFwmzSG3/M3eYtCaHQ==` |
-| `@takazudo/zfb-md-wasm` | `5.1.5` | 5.1.5 | `apps/styleguide` | `sha512-Nu1Llw5Buai9JPuDIdI73VEglKUbRaEod9XpY52jpk7Z98T3MYd4xK09VVQ1pBzSwGLFmVFauHywm1XzdAlKNQ==` |
-| `@takazudo/zudo-doc` | `9.1.1` | 9.1.1 | `apps/styleguide` | `sha512-lHnpKM8gDnt2dUC8BCdZcF69fQhH3uSlKtJ39SgRqKSecxOSCoE0MQFl+pNK1vz2tf5IctYJDqCNgkxjTjK7dQ==` |
-| `@takazudo/zudo-sg` | `0.8.1` | 0.8.1 | `apps/styleguide` | `sha512-kopYbrMriwE76wBNgpykz+VpTpt7sGGgXZzEvtebW7UqXHzYmRxpzClaG5xEOjd1zBeby7KbOdaIO+FxuILKiw==` |
+| `@takazudo/zdtp` | `0.10.1` | 0.10.1 | `apps/styleguide` | `sha512-EKX28QSjOS9fNWxfuNy45z2JL7YpEzKz8JDOts0FitXeIebWNd/Ym8RC8M2QpchdfbjBsDwQ2WzKgH9IApr3+A==` |
+| `@takazudo/zfb-md-wasm` | `8.1.0` | 8.1.0 | `apps/styleguide` | `sha512-jTPpFYN66JVFQ/iOKznMUimaE44SOzvpR0h0HC04HRNDbo/FWLAjXf6JE0V99xcNvYg1ck5f46Pzm1EL770/Xw==` |
+| `@takazudo/zudo-doc` | `15.0.1` | 15.0.1 | `apps/styleguide` | `sha512-wfh5jSyenqUcqUYNRa8m0ci0QnqS/8rqSlhRQpqcLgTiO5/hpXlysqOyWq0qMuClB87Jl6hgwY5umZz580XPng==` |
+| `@takazudo/zudo-sg` | `0.13.1` | 0.13.1 | `apps/styleguide` | `sha512-d6ItOF8Jky7v/FAXPbh+H6TXGNbVWBvMNH/lhcZeeAlk34qi7o69KiUnfjROJxZB5WHO1PSRNS3So1G1HSOcqA==` |
 | `culori` | `^4.0.2` | 4.0.2 | `apps/styleguide` | `sha512-1+BhOB8ahCn4O0cep0Sh2l9KCOfOdY+BXJnKMHFFzDEouSr/el18QwXEMRlOj9UY5nCeA8UN3a/82rUWRBeyBw==` |
 | `diff` | `^8.0.4` | 8.0.4 | `apps/styleguide` | `sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==` |
 | `katex` | `^0.19.0` | 0.19.0 | `apps/styleguide` | `sha512-v6Tznz3zJ7u3niRCoDTsumM2+HA2XXcCu+WAacCeHD2z3p9A9Ks987o5FzfTGBN0e8A0vjEgIDvLbICrXpdw/Q==` |
 | `tailwind-merge` | `3.6.0` | 3.6.0 | `apps/styleguide` | `sha512-uxL7qAVQriqRQPAyK3pj66VqskWqoZ37PW94jwOTwNfq/z9oyu1V+eqrZqtR2+fCiXdYOZe/Modt8GtvqNzu+w==` |
+| `zod` | `^4.3.6` | 4.6.5 | `apps/styleguide`, `packages/pinsel-content` | `sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==` |
+| `@zudo-composer/component-contract` | `git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0` | 1.0.0 (git `c0b452da075b66757c60bd0d721a47062d4354d0`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-cGk7w+sB/cAKH90K93MH9jWlQtKcbjru9bQIFuNUIBZ13oC/qALeZyxNfmIaCPpQJknY6W8S73GLJ2eMn0gHVA==` |
+| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#f276c1f9a35318e3e44125035f8b33f7f33db701` | 0.0.0 (git `f276c1f9a35318e3e44125035f8b33f7f33db701`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-gkxomuGCo6MIHEwM8CDSDgEnJN190q+vDhqdwBsqd8mJAyoMtg57rvwa5mxDI3Yub+3q7HiiV3QVcDkQk5ccwA==` |
 
-Both Composer packages retain their full git commit identities. Since the 2026-11-03 install the lockfile also records codeload tarball SHA-512 integrity for them, shown above. Earlier lockfiles recorded only `gitHosted: true`.
+The two Git archive integrity values above are the SHA-512 of the pinned codeload tarballs.
 
 ## History
 

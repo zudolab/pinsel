@@ -251,7 +251,8 @@ test('raw storage size, mode and byte changes are refused', async () => {
   const world = await syntheticWorld();
   await assert.rejects(transition(world, await materialize(world, 'size', { proof: proof => { proof.preserved.raw.size += 1; } })), /Raw storage size changed/);
   const mode = await materialize(world, 'mode');
-  await chmod(mode.rawPath, 0o600);
+  const originalMode = (await stat(mode.rawPath)).mode;
+  await chmod(mode.rawPath, (originalMode & 0o777) ^ 0o100);
   await assert.rejects(transition(world, mode), /Raw storage mode changed/);
   await assert.rejects(transition(world, await materialize(world, 'bytes', { proof: proof => { proof.preserved.raw.sha256 = 'f'.repeat(64); } })), /Raw storage bytes changed/);
   const edited = await materialize(world, 'edited');

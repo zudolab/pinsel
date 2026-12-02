@@ -18,8 +18,9 @@ rendered preview. Internal compositions, mappings and patterns are not pages.
 Pinsel supplies its actual component pack and `renderRouteDocument` through a
 supported trusted host document renderer. Its `hostDocument.jsxImportSource` is
 explicitly `@takazudo/zfb/zudo-react`; Composer evaluates that trusted document
-graph separately from its Preact editor graph. Composer remains independent of ZFB;
-a handwritten Preact duplicate or public-site framework conversion is not a solution.
+graph separately from its editor graph. The editor and the Pinsel renderer now
+resolve the same ZFB zudo-react version through the installed Composer peer.
+Pinsel retains ownership of its visitor components, document and stylesheet.
 
 Component instances have stable owner-qualified IDs, typed properties and constrained
 named slots. Parents own arrangement and slot order; children own supported content

@@ -13,17 +13,30 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 
 | Identity or gate | Current recorded value |
 | --- | --- |
-| Pinsel integration | [Native page renderer verification latency](#native-page-renderer-verification-latency--2026-11-26), tracked in [Composer #1000](https://github.com/Takazudo/zudo-composer/issues/1000). |
-| Installed package / upstream attestation | `623c292e3215d7a846721a82781f68ad1424bb3c` / `fec041aef6aea40449386928c9500ba5e6726514`. Previous pin evidence is retained in [Native page-edit recovery](#native-page-edit-recovery--2026-11-26). |
+| Pinsel integration | [Dependency adoption rehearsal](#dependency-adoption-rehearsal--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
+| Installed package / upstream attestation | `f276c1f9a35318e3e44125035f8b33f7f33db701` / `b22e5a9fba2cbb01d44570f42fc33332660b4fb7`. Previous pin evidence is retained below. |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
-| Current installed checks | Both importers passed frozen install and dedupe. Cloud Chrome verified the normal edit flow, the same controlled reopen refusal as stock, and the exact offline output. The macOS timing check remains open. |
+| Current installed checks | Frozen install, dedupe, external install, content checks and public site build passed on the rehearsal package. Browser acceptance remains tracked in #75 / #78. |
 | CMS UX repin main CI | [Run 44952067731](https://github.com/zudolab/pinsel/actions/runs/44952067731) at `2da915832870b468ad567424a1aa27404bfdd847` passed all four jobs. Vitest: 1024 passed, 19 skipped. Playwright: 99 passed, 15 skipped, mainly public site, styleguide and visitor coverage. Full native-CMS acceptance remains open. |
 | Previous aa8 installed evidence | Six-route owner-selection matrix complete; retained static preview/build PASS183s and visitor PASS54s; Header href forward saved then separate readonly recovery PASS285s, inverse PASS411s, restart PASS118s. Original failed forward remains FAIL. |
 | Results / FAQ families | At Composer `e802741aaf51bae69b4db67ddc3d80494be61043` on a fresh `notes-v1` stage: FAQ family `fresh-s-faq5-1148` (43 phases) and Results family `fresh-s-res1-1320` (45 phases) complete, with created/moved/restored builds, visitor checks, acceptance manifests and two-child order. The original History41 continuation closed as moot. See [#56](https://github.com/zudolab/pinsel/issues/56#issuecomment-7046662921) and [#62](https://github.com/zudolab/pinsel/issues/62). |
 | Historical full acceptance | At b434/5fe: human PASS969s; semantic refusals PASS256s; controlled recovery PASS270s; fake-provider Assistant seven-case PASS3455s. At Composer `c5ffd410f74ba4b3aa003da068efeeae6e663c37`, the human, negative, response-loss recovery and static gates passed. Seven fake-provider Assistant scenarios have qualified individual evidence, with interrupted suites and Local cleanup failure retained. |
 | Header href | [Sequencing acceptance](#header-href-sequencing-acceptance--2026-11-26) passed at Pinsel `06fec356e878252e6933e90971ece9463d479c0c` on historical Composer `af064e5fadb3a6035522a0f8828ec3c1e8f3b344`. |
 | Open acceptance | Broader installed adoption remains open in [#55](https://github.com/zudolab/pinsel/issues/55) and [#51](https://github.com/zudolab/pinsel/issues/51). Authenticated full-CMS Assistant ([#58](https://github.com/zudolab/pinsel/issues/58)) is **NOT_RUN**. The owner confirmed all prior content was dummy data and [#57](https://github.com/zudolab/pinsel/issues/57#issuecomment-7049273622) closed as moot. Deployment remains disabled. |
+
+## Dependency adoption rehearsal — 2026-12-02
+
+On Pinsel main `02497a81ef79190d1a131b8b32d989e5ceb26c89`, the dependency
+integration first exercised `f276c1f9a35318e3e44125035f8b33f7f33db701` from
+[Composer #1016](https://github.com/Takazudo/zudo-composer/pull/1016), attested by
+`b22e5a9fba2cbb01d44570f42fc33332660b4fb7`. Both importers installed the
+archive with ZFB 8.1.0, zudo-doc 15.0.1, zudo-sg 0.13.1 and zdtp 0.10.1.
+Node 24.13.1 / pnpm 11.5.2 passed frozen install, dedupe, peers, external install,
+workspace typecheck, approved seed, asset checks, content assembly/projection and
+the guarded site build. The historical checker passed 14/14 pages and all
+153 public files passed the output boundary. Track the final package and
+installed browser comparison in [#78](https://github.com/zudolab/pinsel/issues/78).
 
 ## Native page renderer verification latency — 2026-11-26
 

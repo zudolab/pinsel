@@ -19,17 +19,16 @@
   },
   "dependencies": {
     "@pinsel/ui": "workspace:*",
-    "@takazudo/zdtp": "0.9.0",
-    "@takazudo/zfb": "5.1.5",
-    "@takazudo/zfb-md-wasm": "5.1.5",
-    "@takazudo/zfb-runtime": "5.1.5",
-    "@takazudo/zudo-doc": "9.1.1",
-    "@takazudo/zudo-sg": "0.8.1",
+    "@takazudo/zdtp": "0.10.1",
+    "@takazudo/zfb": "8.1.0",
+    "@takazudo/zfb-md-wasm": "8.1.0",
+    "@takazudo/zfb-runtime": "8.1.0",
+    "@takazudo/zudo-doc": "15.0.1",
+    "@takazudo/zudo-sg": "0.13.1",
     "@tailwindcss/browser": "4.3.2",
     "culori": "^4.0.2",
     "diff": "^8.0.4",
     "katex": "^0.19.0",
-    "preact": "^10.29.8",
     "tailwind-merge": "3.6.0",
     "zod": "^4.3.6"
   }

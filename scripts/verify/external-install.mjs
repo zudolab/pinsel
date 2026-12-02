@@ -31,7 +31,7 @@ try {
   await execFile("mkdir", ["-p", host]);
   await writeFile(path.join(host, "package.json"), `${JSON.stringify({
     name: "pinsel-external-install", private: true, version: "0.0.0", type: "module", packageManager: root.packageManager, engines: root.engines,
-    dependencies: { "zudo-composer": toolSpec, "@zudo-composer/component-contract": contractSpec, preact: content.dependencies.preact },
+    dependencies: { "zudo-composer": toolSpec, "@zudo-composer/component-contract": contractSpec, "@takazudo/zfb": content.dependencies["@takazudo/zfb"] },
   }, null, 2)}\n`);
   await writeFile(path.join(host, "pnpm-workspace.yaml"), "packages: []\nautoInstallPeers: false\nallowBuilds:\n  '@zudo-composer/component-contract': true\n  esbuild: true\n");
   await pnpm(["install", "--lockfile-only"]);
