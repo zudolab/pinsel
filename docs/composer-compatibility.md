@@ -14,10 +14,10 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 | Identity or gate | Current recorded value |
 | --- | --- |
 | Pinsel integration | [Responsive Content model selection](#responsive-content-model-selection--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
-| Installed package | `98035eca643df54ae671751c59c1b1911e231737` from [Composer #1021](https://github.com/Takazudo/zudo-composer/issues/1021). |
+| Installed package / upstream attestation | `98035eca643df54ae671751c59c1b1911e231737` / `a3dd6b0ac0ae52c33578ee299d7c84b5b68bce73` from [Composer PR #1022](https://github.com/Takazudo/zudo-composer/pull/1022). |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
-| Current installed checks | Both importers and Git archives verified. The previous package’s completed edit and recovery proofs are recorded below. |
+| Current installed checks | Both importers and Git archives verified. Responsive Schema selection, coordinated Mapping/Note edit and controlled recovery each passed. Both stopped offline builds verified 14 routes and 143 public files. |
 | CMS UX repin main CI | [Run 44952067731](https://github.com/zudolab/pinsel/actions/runs/44952067731) at `2da915832870b468ad567424a1aa27404bfdd847` passed all four jobs. Vitest: 1024 passed, 19 skipped. Playwright: 99 passed, 15 skipped, mainly public site, styleguide and visitor coverage. Full native-CMS acceptance remains open. |
 | Previous aa8 installed evidence | Six-route owner-selection matrix complete; retained static preview/build PASS183s and visitor PASS54s; Header href forward saved then separate readonly recovery PASS285s, inverse PASS411s, restart PASS118s. Original failed forward remains FAIL. |
 | Results / FAQ families | At Composer `e802741aaf51bae69b4db67ddc3d80494be61043` on a fresh `notes-v1` stage: FAQ family `fresh-s-faq5-1148` (43 phases) and Results family `fresh-s-res1-1320` (45 phases) complete, with created/moved/restored builds, visitor checks, acceptance manifests and two-child order. The original History41 continuation closed as moot. See [#56](https://github.com/zudolab/pinsel/issues/56#issuecomment-7046662921) and [#62](https://github.com/zudolab/pinsel/issues/62). |
@@ -36,7 +36,56 @@ the late response selected Entries.
 
 Both Pinsel importers install `98035eca643df54ae671751c59c1b1911e231737`.
 This package retains the active Content editor when qualifying its selection.
-The ZFB peer and component contract remain at their previous versions.
+The ZFB peer and component contract remain at their previous versions. The
+[upstream attestation](https://github.com/Takazudo/zudo-composer/commit/a3dd6b0ac0ae52c33578ee299d7c84b5b68bce73)
+records 805 files with a normalized payload SHA-256 of
+`5edaf2fa91843e6cd21f48f57575a2341e6f4bb3840e1129de4f2643dd7bea93`.
+A fresh strict external consumer imported all nine runtime entries. Both
+installed importer paths and the two Git archive SHA-512 values matched the
+workspace lockfile. On Pinsel `eb0810e36e3fd234cc82d67a045994a089941f4f`,
+the [PR CI run](https://github.com/zudolab/pinsel/actions/runs/46859376815)
+passed all four jobs, including both builds, unit tests, browser tests, approved
+seed and public output checks. Locally, a 15 ms terminal-drain unit test first
+hit the overall read deadline under concurrent load. The unchanged full unit
+suite then passed 1,028 tests with 19 skips. Guarded Playwright passed 99 tests
+with 15 skips. The strict site check passed 14 pages and the public output
+check passed 153 files. The styleguide built 50 pages.
+
+On the preceding package, selecting Note from bare `/content` caused two
+model reads, each followed by entry paging and scanning. At 390 × 844,
+selecting **Edit schema** during the second read left **Entries** visible.
+All reads returned 200 and the stopped state matched the initial capture.
+[Before-fix Pinsel trace](https://github.com/zudolab/pinsel/issues/78#issuecomment-7342282695).
+
+On the new package, the same Note selection and responsive menu action
+opened the model once. **Schema** remained selected after the provider reads
+settled. Chrome 156.0.8078.4 recorded zero mutations or page errors. The
+stopped captures before and after the read-only operation matched byte for
+byte (`470edc1fc742f94f6e363225e16e3b2b20a96a2c6d95f3b976335cca818385e9`).
+[After-fix Pinsel trace](https://github.com/zudolab/pinsel/issues/78#issuecomment-7342417165).
+
+At the native freeze of a saved Lessons preview, opening Home pricing Mapping
+and the target Note in separate tabs resolved all 25 models, eight Course
+fields, the selected consultation entry and six applied preview bindings. The
+Mapping draft survived reconciliation and Escape restored the saved name.
+The single Note `put-entry` advanced generation and token from 1 to 2.
+The title survived reload and appeared in the built H1 at
+`/notes/free-tuition`. The complete capture comparison isolated the edit to
+that record and its bookkeeping. The stopped and post-build captures matched
+at `99d81cf706cebfcf8b558b96b196f7cc2f9817fe4dadf5316a2214b8d192df4c`.
+The exact build verified 14 routes and 143 public files.
+One preview-context read overlapping the save returned HTTP 409 during
+reload. Its response body was unavailable. The subsequent reload resolved
+the saved title. [Coordinated browser replay](https://github.com/zudolab/pinsel/issues/75#issuecomment-7342525680).
+
+A separate run dropped the successful response to a Lessons placement move.
+After browser relaunch the original request UUID and receipt were recovered.
+A separately confirmed inverse restored the authored values and original
+placement order, retaining Composition history. The Content generation audit
+was empty. The restored and post-build captures matched at
+`b543aa1fe560fdf5a1e6b1a0a5e6f5f76d64b89c220c7b8768769c8750b4f6e6`.
+The exact build verified all 14 routes and 143 public files.
+[Recovery and offline proof](https://github.com/zudolab/pinsel/issues/78#issuecomment-7342494569).
 
 ## Coordinated workspace opening — 2026-12-02
 

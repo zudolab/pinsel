@@ -10,7 +10,7 @@ Two distinct package-root commits of `Takazudo/zudo-composer` are consumed. Neit
 
 | Package | Manifest specifier (both importers) | Lockfile tarball integrity | Identity |
 | --- | --- | --- | --- |
-| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#98035eca643df54ae671751c59c1b1911e231737` | `sha512-CuKkCeVif7Cm6vRQdn39PeKfADDP21dATsN0ES64SyZcC65VAuytOloRwQ2nM9+pzol9henEZU11zSY2Flx7LA==` | Preserves the active Content provider on first model selection. [Composer #1021](https://github.com/Takazudo/zudo-composer/issues/1021). |
+| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#98035eca643df54ae671751c59c1b1911e231737` | `sha512-CuKkCeVif7Cm6vRQdn39PeKfADDP21dATsN0ES64SyZcC65VAuytOloRwQ2nM9+pzol9henEZU11zSY2Flx7LA==` | Preserves the active Content provider on first model selection. Attested at `a3dd6b0ac0ae52c33578ee299d7c84b5b68bce73` in [Composer PR #1022](https://github.com/Takazudo/zudo-composer/pull/1022). |
 | `@zudo-composer/component-contract` | `git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0` | `sha512-cGk7w+sB/cAKH90K93MH9jWlQtKcbjru9bQIFuNUIBZ13oC/qALeZyxNfmIaCPpQJknY6W8S73GLJ2eMn0gHVA==` | Contract package-root handoff commit (`package/component-contract-v1`), version 1.0.0. Unchanged since the first pin. |
 
 Importers: `packages/pinsel-content`, `packages/pinsel-ui`. Both are installed only as `git+https://github.com/Takazudo/zudo-composer.git#<full-sha>`; there is no npm release of `zudo-composer`.
