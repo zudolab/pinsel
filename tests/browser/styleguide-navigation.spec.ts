@@ -11,7 +11,7 @@ const dist = path.join(repoRoot, "apps/styleguide/dist");
 const hostRequire = createRequire(path.join(repoRoot, "apps/styleguide/package.json"));
 
 for (const width of [1440, 390]) {
-  test(`styleguide document navigation and doc 9 loading CSS at ${width}px`, async ({ page }) => {
+  test(`styleguide document navigation and loading overlay CSS at ${width}px`, async ({ page }) => {
     const { buildPageLoadingOverlayBootstrap } = await import(pathToFileURL(hostRequire.resolve("@takazudo/zudo-doc/page-loading")).href);
     await page.setViewportSize({ width, height: 900 });
     await serveRoot(page, origin, dist);
@@ -40,7 +40,7 @@ for (const width of [1440, 390]) {
       await expect(overlay).toHaveAttribute("aria-hidden", "false");
       await expect(overlay).toHaveCSS("opacity", "1");
       const loadingBox = await overlay.boundingBox();
-      // zudo-doc 9.1 intentionally covers chrome as well as content.
+      // The loading overlay covers the entire viewport, including the chrome.
       expect(loadingBox!.x).toBeCloseTo(0, 0);
       expect(loadingBox!.y).toBeCloseTo(0, 0);
       expect(loadingBox!.width).toBeCloseTo(width, 0);
