@@ -10,6 +10,7 @@ import { ArticleLayout, RelatedNote } from "../article-layout/article-layout";
 import { ART_SOURCES } from "../art-window/art-sources";
 import { ArtWindow } from "../art-window/art-window";
 import { Breadcrumb } from "../breadcrumb/breadcrumb";
+import { ArticleHeadingBlock } from "../contract/contract-components";
 import { ContactForm, CourseOption } from "../contact-form/contact-form";
 import { ContactLayout, Step } from "../contact-layout/contact-layout";
 import { Cta, ctaHeadingLines, ctaRemainder } from "../cta/cta";
@@ -252,10 +253,19 @@ describe("page blocks", () => {
     );
   });
 
-  it("ArticleHeading phrases the free-tuition title and ArticleLayout builds Contents from the h2s", () => {
-    expect(renderToString(<ArticleHeading title="ドイツの美大は学費が無料" description="d" eyebrow="Pinsel Notes" slug="free-tuition" parentLabel="Notes" parentHref="/notes/" />)).toContain(
-      '<h1><span class="title-phrase">ドイツの美大は</span><span class="title-phrase">学費が無料</span></h1>',
-    );
+  it.each([
+    ["free-tuition", "ドイツの美大は学費が無料", '<span class="title-phrase">ドイツの美大は</span><span class="title-phrase">学費が無料</span>'],
+    ["free-tuition", "ドイツの美大は学費が無料？", "ドイツの美大は学費が無料？"],
+    ["free-tuition", "追記：費用 & 奨学金", "追記：費用 &amp; 奨学金"],
+    ["other-note", "ドイツの美大は学費が無料", "ドイツの美大は学費が無料"],
+  ])("both article heading renderers preserve %s's authored title %s", (slug, title, expected) => {
+    const props = { slug, title, description: "d" };
+    const story = renderToString(<ArticleHeading {...props} eyebrow="Pinsel Notes" parentLabel="Notes" parentHref="/notes/" />);
+    const packed = renderToString(<ArticleHeadingBlock {...props} />);
+    for (const html of [story, packed]) expect(html).toContain(`<h1>${expected}</h1>`);
+  });
+
+  it("ArticleLayout builds Contents from the h2s", () => {
     const html = renderToString(
       <ArticleLayout markdown={"前文\n\n## 一つ目\n\n本文 [お問い合わせ](/contact/)\n\n## 二つ目"} contentsLabel="Contents" allNotesLabel="All Notes" related={[<RelatedNote href="/notes/a/" title="A" route={{ pathname: "/notes/a/" }} />, <RelatedNote href="/notes/b/" title="B" route={{ pathname: "/notes/a/" }} />]} />,
     );
