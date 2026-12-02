@@ -10,7 +10,7 @@ Two distinct package-root commits of `Takazudo/zudo-composer` are consumed. Neit
 
 | Package | Manifest specifier (both importers) | Lockfile tarball integrity | Identity |
 | --- | --- | --- | --- |
-| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#a40cd0d9248977c1bb8a5d4843837c5848d345be` | `sha512-JGp8AV2HDqjJNUFi+HjbkXd7RNblJWgEMb8IKXUwC3ymQFS+oDXfjJmoXX6F+snBDR4DUXT9O2Qpsbu+Og+qfA==` | Payload attested at `53d84fb7a0f5430a291be3fbecea148494e9adda` in [Composer #1017](https://github.com/Takazudo/zudo-composer/issues/1017). |
+| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#85e6212c72d97d9ed9b8cb1845b37250ff4676e8` | `sha512-MVsHkly7p7pGS1vg+ijzePE6ttjhXRULQ6HkP3t7p+gACQHJejgHuQks7sIj0saV9GHcDZ9vsiK0ep8ce69Xcw==` | Coordinated Content navigation and record-name fixes from [Composer PR #1020](https://github.com/Takazudo/zudo-composer/pull/1020). |
 | `@zudo-composer/component-contract` | `git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0` | `sha512-cGk7w+sB/cAKH90K93MH9jWlQtKcbjru9bQIFuNUIBZ13oC/qALeZyxNfmIaCPpQJknY6W8S73GLJ2eMn0gHVA==` | Contract package-root handoff commit (`package/component-contract-v1`), version 1.0.0. Unchanged since the first pin. |
 
 Importers: `packages/pinsel-content`, `packages/pinsel-ui`. Both are installed only as `git+https://github.com/Takazudo/zudo-composer.git#<full-sha>`; there is no npm release of `zudo-composer`.
@@ -40,7 +40,7 @@ Importers: `packages/pinsel-content`, `packages/pinsel-ui`. Both are installed o
 | `tailwind-merge` | `3.6.0` | 3.6.0 | `apps/styleguide` | `sha512-uxL7qAVQriqRQPAyK3pj66VqskWqoZ37PW94jwOTwNfq/z9oyu1V+eqrZqtR2+fCiXdYOZe/Modt8GtvqNzu+w==` |
 | `zod` | `^4.3.6` | 4.6.7 | `apps/styleguide`, `packages/pinsel-content` | `sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==` |
 | `@zudo-composer/component-contract` | `git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0` | 1.0.0 (git `c0b452da075b66757c60bd0d721a47062d4354d0`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-cGk7w+sB/cAKH90K93MH9jWlQtKcbjru9bQIFuNUIBZ13oC/qALeZyxNfmIaCPpQJknY6W8S73GLJ2eMn0gHVA==` |
-| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#a40cd0d9248977c1bb8a5d4843837c5848d345be` | 0.0.0 (git `a40cd0d9248977c1bb8a5d4843837c5848d345be`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-JGp8AV2HDqjJNUFi+HjbkXd7RNblJWgEMb8IKXUwC3ymQFS+oDXfjJmoXX6F+snBDR4DUXT9O2Qpsbu+Og+qfA==` |
+| `zudo-composer` | `git+https://github.com/Takazudo/zudo-composer.git#85e6212c72d97d9ed9b8cb1845b37250ff4676e8` | 0.0.0 (git `85e6212c72d97d9ed9b8cb1845b37250ff4676e8`) | `packages/pinsel-content`, `packages/pinsel-ui` | `sha512-MVsHkly7p7pGS1vg+ijzePE6ttjhXRULQ6HkP3t7p+gACQHJejgHuQks7sIj0saV9GHcDZ9vsiK0ep8ce69Xcw==` |
 
 The two Git archive integrity values above are the SHA-512 of the pinned codeload tarballs.
 

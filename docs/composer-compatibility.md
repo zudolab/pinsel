@@ -13,8 +13,8 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 
 | Identity or gate | Current recorded value |
 | --- | --- |
-| Pinsel integration | [Verified dependency package](#verified-dependency-package--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
-| Installed package / upstream attestation | `a40cd0d9248977c1bb8a5d4843837c5848d345be` / `53d84fb7a0f5430a291be3fbecea148494e9adda`. Previous pin evidence is retained below. |
+| Pinsel integration | [Coordinated workspace opening](#coordinated-workspace-opening--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
+| Installed package | `85e6212c72d97d9ed9b8cb1845b37250ff4676e8` from [Composer PR #1020](https://github.com/Takazudo/zudo-composer/pull/1020). |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
 | Current installed checks | Both importers and their lockfile archive integrities verified. Frozen install and dedupe passed. Installed editing is tracked in #75 / #78. |
@@ -25,6 +25,24 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 | Header href | [Sequencing acceptance](#header-href-sequencing-acceptance--2026-11-26) passed at Pinsel `06fec356e878252e6933e90971ece9463d479c0c` on historical Composer `af064e5fadb3a6035522a0f8828ec3c1e8f3b344`. |
 | Open acceptance | Broader installed adoption remains open in [#55](https://github.com/zudolab/pinsel/issues/55) and [#51](https://github.com/zudolab/pinsel/issues/51). Authenticated full-CMS Assistant ([#58](https://github.com/zudolab/pinsel/issues/58)) is **NOT_RUN**. The owner confirmed all prior content was dummy data and [#57](https://github.com/zudolab/pinsel/issues/57#issuecomment-7049273622) closed as moot. Deployment remains disabled. |
 
+## Coordinated workspace opening — 2026-12-02
+
+During a saved Lessons preview refresh, two tabs opening at the native freeze
+could bind to the workspace and resolve the selected Course while the Mapping
+tab's Content tree still reported a coordination warning. The tree stayed at
+zero of 25 models for the entire 180-second rehearsal observation. Cancelling
+an unsaved Mapping name with Escape also left the live input showing the draft.
+Both observations and the retained owner data are tracked in
+[Pinsel #75](https://github.com/zudolab/pinsel/issues/75) and
+[Composer #1019](https://github.com/Takazudo/zudo-composer/issues/1019).
+
+Both Pinsel importers now install `85e6212c72d97d9ed9b8cb1845b37250ff4676e8`
+with ZFB 8.1.2. This package loads the Content tree for the opened workspace,
+clears a prior workspace's navigation while opening, and cancels focused
+record-name edits before blur can commit them. The Pinsel renderer also uses
+the current authored Note title when its text differs from the approved
+two-phrase layout, so edits can reach both metadata and the public heading.
+
 ## Verified dependency package — 2026-12-02
 
 Both Pinsel importers resolve the same installed Composer package root
@@ -33,7 +51,13 @@ Both Pinsel importers resolve the same installed Composer package root
 importer, installed package path and Git archive SHA-512 was checked. The exact
 Composer renderer peer is ZFB 8.1.2. The updated workspace also installs
 zudo-doc 15.0.2, zudo-sg 0.13.2 and zdtp 0.10.2.
-See [the dependency ledger](dependencies.md) and [Composer PR #1018](https://github.com/Takazudo/zudo-composer/pull/1018).
+Composer PR #1018 merged as `adf1ef8c03151dffc70b9fc72433384e68969013`.
+The payload attestation was recorded at `53d84fb7a0f5430a291be3fbecea148494e9adda`.
+Pinsel head `60dce01378d19edca096a95d616406fb74c80feb` passed all four
+[PR CI jobs](https://github.com/zudolab/pinsel/actions/runs/46841290364),
+including 1,028 unit tests and 99 browser tests. Local checks included 9 strict
+external runtime imports, public output boundaries, 14/14 historical content
+pages and 49 layered tokens in both the site and styleguide.
 
 ## Dependency adoption rehearsal — 2026-12-02
 
