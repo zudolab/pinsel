@@ -14,10 +14,10 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 | Identity or gate | Current recorded value |
 | --- | --- |
 | Pinsel integration | [Coordinated workspace opening](#coordinated-workspace-opening--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
-| Installed package | `85e6212c72d97d9ed9b8cb1845b37250ff4676e8` from [Composer PR #1020](https://github.com/Takazudo/zudo-composer/pull/1020). |
+| Installed package / upstream attestation | `85e6212c72d97d9ed9b8cb1845b37250ff4676e8` / `bdaf74a81717c3ac4ddbfbbfe29e4e63a74fb71a` from [Composer PR #1020](https://github.com/Takazudo/zudo-composer/pull/1020). |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
-| Current installed checks | Both importers and their lockfile archive integrities verified. Frozen install and dedupe passed. Installed editing is tracked in #75 / #78. |
+| Current installed checks | Frozen install, dedupe and nine isolated public imports passed. Fresh-stage edit, save, reload, stopped capture and offline build passed on the current package. |
 | CMS UX repin main CI | [Run 44952067731](https://github.com/zudolab/pinsel/actions/runs/44952067731) at `2da915832870b468ad567424a1aa27404bfdd847` passed all four jobs. Vitest: 1024 passed, 19 skipped. Playwright: 99 passed, 15 skipped, mainly public site, styleguide and visitor coverage. Full native-CMS acceptance remains open. |
 | Previous aa8 installed evidence | Six-route owner-selection matrix complete; retained static preview/build PASS183s and visitor PASS54s; Header href forward saved then separate readonly recovery PASS285s, inverse PASS411s, restart PASS118s. Original failed forward remains FAIL. |
 | Results / FAQ families | At Composer `e802741aaf51bae69b4db67ddc3d80494be61043` on a fresh `notes-v1` stage: FAQ family `fresh-s-faq5-1148` (43 phases) and Results family `fresh-s-res1-1320` (45 phases) complete, with created/moved/restored builds, visitor checks, acceptance manifests and two-child order. The original History41 continuation closed as moot. See [#56](https://github.com/zudolab/pinsel/issues/56#issuecomment-7046662921) and [#62](https://github.com/zudolab/pinsel/issues/62). |
@@ -42,6 +42,44 @@ clears a prior workspace's navigation while opening, and cancels focused
 record-name edits before blur can commit them. The Pinsel renderer also uses
 the current authored Note title when its text differs from the approved
 two-phrase layout, so edits can reach both metadata and the public heading.
+
+The 805-file payload inventory at upstream `bdaf74a81717c3ac4ddbfbbfe29e4e63a74fb71a`
+has SHA-256 `af25bc6927d85386ce786a96a89155c1303f1e255a26da19c95504e14ca95918`.
+Both Git archive integrities match the lockfile. Node 24.13.1 and pnpm 11.5.2
+passed frozen install, dedupe, the isolated strict installation and its nine
+runtime entry imports. On Pinsel `d1a0c55f36fa2ba451e41244da4ba0c81af5c31a`,
+all four [PR CI jobs](https://github.com/zudolab/pinsel/actions/runs/46847664554)
+and [push CI jobs](https://github.com/zudolab/pinsel/actions/runs/46847656226)
+passed. Cloud also ran the workspace typecheck and Vitest on Node 24.13.1 with
+1,028 passes and 19 existing skips.
+
+On a fresh known-data `notes-v1` stage and Chrome for Testing 156.0.8078.4
+profile, a saved `/lessons` preview refresh entered its native freeze. The
+Home pricing Mapping and qualified `content-filesystem/note/free-tuition`
+opened in separate tabs. Once coordination settled, the Content tree listed all
+25 models, Course showed eight fields, the selected source was `consultation`,
+and the preview showed six of six bindings applied. The unsaved Mapping name
+survived the refresh. Escape restored the saved name. One `put-entry` returned
+HTTP 200, and reloading the Note showed the edited title.
+
+After stopping the editor, the entry generation and Content mutation token
+had each advanced once (1 → 2). The full capture comparison found changes
+only to the title, its generation/timestamp, the Content token and digest.
+The before capture was `ec451370b20664061bf19b45a48fbc93bf4eab138d225d01149826ad5c14d07f`.
+The after capture and post-build capture both had digest
+`b6b2e312defcb0aaeb5e46c1cbe91740848a3252c69ee5b7048cf5362a1a2f7e`.
+The offline build verified 14 routes, 143 exact public files and the edited
+`/notes/free-tuition` H1. The macOS Chrome fatal-open and physical IME
+checks remain with the device owner. [Matched browser and build evidence](https://github.com/zudolab/pinsel/issues/75#issuecomment-7340878614).
+
+A separate fresh stage exercised response-loss recovery on a Lessons placement.
+Chromium closed after the forward edit committed. Reopening the profile recovered
+the same successful operation and receipt. A separately reviewed inverse restored
+the canonical values and preserved history. The stopped capture went from
+`a43dbc2bbddde94d2cecee0df34ae0edd9c3553496c44903b1682310421908f5` to
+`20fbeb39181403a27cc74e9fd6d0df5aa0a11e8dad83d7ac651d949f611c918b`.
+The offline build verified all 14 routes and 143 public files.
+[Controlled recovery evidence](https://github.com/zudolab/pinsel/issues/78#issuecomment-7340958054).
 
 ## Verified dependency package — 2026-12-02
 
