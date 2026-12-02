@@ -6,7 +6,7 @@ export interface ArticleHeadingProps {
   title: string;
   description: string;
   eyebrow: string;
-  /** The note's slug; a few approved titles break into phrases by slug. */
+  /** The slug identifies titles with an approved phrase layout. */
   slug: string;
   parentLabel: string;
   parentHref: string;
@@ -17,9 +17,14 @@ export const TITLE_PHRASES: Readonly<Record<string, readonly string[]>> = {
   "free-tuition": ["ドイツの美大は", "学費が無料"],
 };
 
+export function articleHeadingTitle(slug: string, title: string): Child {
+  const phrases = TITLE_PHRASES[slug];
+  if (!Array.isArray(phrases) || phrases.join("") !== title) return title;
+  return phrases.map((phrase) => <span class="title-phrase">{phrase}</span>);
+}
+
 /** A note article's breadcrumb, heading block and ribbon art (`build.py note()`). */
 export function ArticleHeading(props: ArticleHeadingProps): Child {
-  const phrases = TITLE_PHRASES[props.slug];
   return (
     <>
       <Breadcrumb label={props.title} parentLabel={props.parentLabel} parentHref={props.parentHref} />
@@ -27,7 +32,7 @@ export function ArticleHeading(props: ArticleHeadingProps): Child {
         <header class="page-heading reading-zone">
           <div>
             <p class="eyebrow">{props.eyebrow}</p>
-            <h1>{phrases ? phrases.map((phrase) => <span class="title-phrase">{phrase}</span>) : props.title}</h1>
+            <h1>{articleHeadingTitle(props.slug, props.title)}</h1>
           </div>
           <div class="page-heading__description">
             <p>{props.description}</p>

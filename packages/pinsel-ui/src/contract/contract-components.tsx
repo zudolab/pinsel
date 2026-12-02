@@ -1,5 +1,5 @@
 import { h, type Child } from "@takazudo/zfb/zudo-react";
-import { TITLE_PHRASES } from "../article-heading/article-heading";
+import { articleHeadingTitle } from "../article-heading/article-heading";
 import { ArtWindow, type ArtSize, type ArtSlot } from "../art-window/art-window";
 import { ContactForm } from "../contact-form/contact-form";
 import { ctaHeadingLines, ctaRemainder } from "../cta/cta";
@@ -390,13 +390,12 @@ export function VoiceDetailBlock(props: { author: string; yearLabel: string; sch
 // ---- Notes ----------------------------------------------------------------
 
 export function ArticleHeadingBlock(props: { title: string; description: string; slug: string; eyebrow?: Slot }): Child {
-  const phrases = TITLE_PHRASES[props.slug];
   return (
     <div class="container article-heading">
       <header class="page-heading reading-zone">
         <div>
           {children(props.eyebrow)}
-          <h1>{phrases ? phrases.map((phrase) => <span class="title-phrase">{phrase}</span>) : props.title}</h1>
+          <h1>{articleHeadingTitle(props.slug, props.title)}</h1>
         </div>
         <div class="page-heading__description">
           <p>{props.description}</p>
