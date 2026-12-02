@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@pinsel/ui": "workspace:*",
-    "@takazudo/zfb": "8.1.0",
-    "@takazudo/zfb-runtime": "8.1.0"
+    "@takazudo/zfb": "8.1.2",
+    "@takazudo/zfb-runtime": "8.1.2"
   },
   "devDependencies": {
     "wrangler": "4.149.0"

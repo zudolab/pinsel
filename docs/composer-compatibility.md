@@ -13,17 +13,27 @@ requires fresh installed acceptance; earlier passes do not automatically transfe
 
 | Identity or gate | Current recorded value |
 | --- | --- |
-| Pinsel integration | [Dependency adoption rehearsal](#dependency-adoption-rehearsal--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
-| Installed package / upstream attestation | `f276c1f9a35318e3e44125035f8b33f7f33db701` / `b22e5a9fba2cbb01d44570f42fc33332660b4fb7`. Previous pin evidence is retained below. |
+| Pinsel integration | [Verified dependency package](#verified-dependency-package--2026-12-02), tracked in [#78](https://github.com/zudolab/pinsel/issues/78). |
+| Installed package / upstream attestation | `a40cd0d9248977c1bb8a5d4843837c5848d345be` / `53d84fb7a0f5430a291be3fbecea148494e9adda`. Previous pin evidence is retained below. |
 | Component contract | `c0b452da075b66757c60bd0d721a47062d4354d0` |
 | Workspace / renderer | `pinsel`, stage `notes-v1`, snapshot 1 / Composition 2, pack `pinsel@0.4.0`, `pinsel-zfb@native-v3` |
-| Current installed checks | Frozen install, dedupe, external install, content checks and public site build passed on the rehearsal package. Browser acceptance remains tracked in #75 / #78. |
+| Current installed checks | Both importers and their lockfile archive integrities verified. Frozen install and dedupe passed. Installed editing is tracked in #75 / #78. |
 | CMS UX repin main CI | [Run 44952067731](https://github.com/zudolab/pinsel/actions/runs/44952067731) at `2da915832870b468ad567424a1aa27404bfdd847` passed all four jobs. Vitest: 1024 passed, 19 skipped. Playwright: 99 passed, 15 skipped, mainly public site, styleguide and visitor coverage. Full native-CMS acceptance remains open. |
 | Previous aa8 installed evidence | Six-route owner-selection matrix complete; retained static preview/build PASS183s and visitor PASS54s; Header href forward saved then separate readonly recovery PASS285s, inverse PASS411s, restart PASS118s. Original failed forward remains FAIL. |
 | Results / FAQ families | At Composer `e802741aaf51bae69b4db67ddc3d80494be61043` on a fresh `notes-v1` stage: FAQ family `fresh-s-faq5-1148` (43 phases) and Results family `fresh-s-res1-1320` (45 phases) complete, with created/moved/restored builds, visitor checks, acceptance manifests and two-child order. The original History41 continuation closed as moot. See [#56](https://github.com/zudolab/pinsel/issues/56#issuecomment-7046662921) and [#62](https://github.com/zudolab/pinsel/issues/62). |
 | Historical full acceptance | At b434/5fe: human PASS969s; semantic refusals PASS256s; controlled recovery PASS270s; fake-provider Assistant seven-case PASS3455s. At Composer `c5ffd410f74ba4b3aa003da068efeeae6e663c37`, the human, negative, response-loss recovery and static gates passed. Seven fake-provider Assistant scenarios have qualified individual evidence, with interrupted suites and Local cleanup failure retained. |
 | Header href | [Sequencing acceptance](#header-href-sequencing-acceptance--2026-11-26) passed at Pinsel `06fec356e878252e6933e90971ece9463d479c0c` on historical Composer `af064e5fadb3a6035522a0f8828ec3c1e8f3b344`. |
 | Open acceptance | Broader installed adoption remains open in [#55](https://github.com/zudolab/pinsel/issues/55) and [#51](https://github.com/zudolab/pinsel/issues/51). Authenticated full-CMS Assistant ([#58](https://github.com/zudolab/pinsel/issues/58)) is **NOT_RUN**. The owner confirmed all prior content was dummy data and [#57](https://github.com/zudolab/pinsel/issues/57#issuecomment-7049273622) closed as moot. Deployment remains disabled. |
+
+## Verified dependency package — 2026-12-02
+
+Both Pinsel importers resolve the same installed Composer package root
+`a40cd0d9248977c1bb8a5d4843837c5848d345be` and the contract at
+`c0b452da075b66757c60bd0d721a47062d4354d0`. Each manifest, lockfile
+importer, installed package path and Git archive SHA-512 was checked. The exact
+Composer renderer peer is ZFB 8.1.2. The updated workspace also installs
+zudo-doc 15.0.2, zudo-sg 0.13.2 and zdtp 0.10.2.
+See [the dependency ledger](dependencies.md) and [Composer PR #1018](https://github.com/Takazudo/zudo-composer/pull/1018).
 
 ## Dependency adoption rehearsal — 2026-12-02
 

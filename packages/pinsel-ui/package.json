@@ -18,8 +18,8 @@
     "check:art": "node scripts/gen-art-sources.mjs --check"
   },
   "dependencies": {
-    "@takazudo/zfb": "8.1.0",
+    "@takazudo/zfb": "8.1.2",
     "@zudo-composer/component-contract": "git+https://github.com/Takazudo/zudo-composer.git#c0b452da075b66757c60bd0d721a47062d4354d0",
-    "zudo-composer": "git+https://github.com/Takazudo/zudo-composer.git#f276c1f9a35318e3e44125035f8b33f7f33db701"
+    "zudo-composer": "git+https://github.com/Takazudo/zudo-composer.git#a40cd0d9248977c1bb8a5d4843837c5848d345be"
   }
 }
